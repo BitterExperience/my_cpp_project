@@ -131,7 +131,7 @@ int findMaxNumber(int number1, int number2)
         вернет наибольшее число
 */
 {
-    return (number1 > number2) ? number1 : number2;
+    return (number1 > number2) ? number1 : number2; // return max(number1, number2)
 }
 
 
